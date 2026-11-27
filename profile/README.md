@@ -16,6 +16,7 @@
 | --- | --- | --- | --- |
 | [WishingSkin/WishingSkin](https://github.com/WishingSkin/WishingSkin) | 皮肤站本体、Yggdrasil 外置登录、主题系统、备份迁移与运维 CLI | Go 1.26 / Vue 3 / MySQL 8 / PostgreSQL | [Releases](https://github.com/WishingSkin/WishingSkin/releases) / [使用手册](https://github.com/WishingSkin/WishingSkin/blob/master/docs/user-guide.md) |
 | [WishingSkin/plugins](https://github.com/WishingSkin/plugins) | 官方 Plugin Runtime v2 动态插件与静态市场索引 | Go 1.26 / Ed25519 / GitHub Pages | [市场 JSON](https://wishingskin.github.io/plugins/catalog.json) / [插件列表](https://github.com/WishingSkin/plugins#官方插件目录) |
+| [WishingSkin/website](https://github.com/WishingSkin/website) | 官方网站主页与中文 Wiki 文档中心（交互式主题与 3D 预览） | VitePress / Vue 3 / GitHub Pages | [在线访问](https://wishingskin.github.io/website/) / [文档 Wiki](https://wishingskin.github.io/website/docs/) |
 
 ## 官方插件市场一键接入
 
